@@ -1,0 +1,6 @@
+openmc
+ipykernel
+neutronics_material_maker
+pyvista[jupyter]
+kdsource
+mcpl
